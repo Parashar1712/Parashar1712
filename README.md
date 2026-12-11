@@ -96,7 +96,7 @@
 </div>
 
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Parashar1712&hide_border=true&background=0B130E&border=D4AF37&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=F3ECD9&currStreakNum=F3ECD9&sideNums=F3ECD9&dates=8C7328"/>
+<img src="https://streak-stats.demolab.com?user=Parashar1712&hide_border=true&background=0B130E&border=D4AF37&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=F3ECD9&currStreakNum=F3ECD9&sideNums=F3ECD9&dates=8C7328" alt="GitHub Streak"/>
 </div>
 
 <div align="center">
